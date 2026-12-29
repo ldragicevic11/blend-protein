@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="sr" data-tenant="blend">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no" />
+    <meta name="description" content="Poručite proteinsku ovsenu kašu ili grizolat iz Blenda — Night Oat, Bardolino, Tiramisu, Ferrero… Danila Kiša 5, Novi Sad." />
+    <meta name="theme-color" content="#18191B" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Blend" />
+    <link rel="icon" href="/blend-protein/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/blend-protein/apple-touch-icon.png" />
+    <title>BLEND Protein food&drink · Novi Sad</title>
+    <style>
+      /* Splash painted before the JS bundle arrives (slow networks): brand colour + name, replaced by React. */
+      html, body, #root { height: 100%; margin: 0; }
+      body { background: var(--color-cream-100, #fff); }
+      .splash { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: var(--color-forest-800, #222); }
+      .splash-name { font-family: var(--font-display, sans-serif); font-weight: var(--display-weight, 400); font-size: calc(40px * var(--display-scale, 1)); letter-spacing: var(--display-tracking, 0.02em); text-transform: var(--display-case, none); }
+      .splash-sub { font: 600 12px -apple-system, BlinkMacSystemFont, system-ui, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.55; }
+    </style>
+  <style id="tenant-theme">
+ html[data-tenant="blend"] {
+  --color-cream-50: #27282B;
+  --color-cream-100: #18191B;
+  --color-cream-200: #131415;
+  --color-cream-300: #35373B;
+  --color-cream-400: #55585D;
+  --color-azure-100: #163331;
+  --color-azure-200: #2EC4B6;
+  --color-azure-300: #4CD2C5;
+  --color-azure-400: #7ADFD5;
+  --color-on-primary: #10201F;
+  --color-forest-950: #FFFFFF;
+  --color-forest-900: #F2F4F4;
+  --color-forest-800: #F7F9F9;
+  --color-forest-700: #E2E6E6;
+  --color-forest-600: #BCC2C3;
+  --color-forest-500: #959C9D;
+  --color-forest-400: #7B8283;
+  --color-flame-100: #3A1828;
+  --color-flame-200: #5E2643;
+  --color-flame-500: #D1366F;
+  --color-flame-600: #F25F96;
+  --color-flame-700: #FF8DB7;
+  --color-tomato-500: #EF6A5B;
+  --color-tomato-100: #3A1C17;
+  --color-basil-500: #5FC98A;
+  --color-basil-100: #16301F;
+  --color-notice-500: #F2C14E;
+  --color-notice-100: #3A2D10;
+  --color-ink: #EEF1F1;
+  --color-ink-2: #BCC2C3;
+  --color-ink-3: #868D8E;
+  --font-display: "Audiowide", "Eurostile", "Arial Black", sans-serif;
+  --display-scale: 0.72;
+  --display-tracking: 0.02em;
+  --display-case: uppercase;
+  --display-weight: 400;
+  --motif: repeating-linear-gradient(135deg, transparent 0 22px, rgba(46, 196, 182, 0.30) 22px 24px, transparent 24px 46px, rgba(242, 95, 150, 0.26) 46px 48px, transparent 48px 70px, rgba(242, 193, 78, 0.22) 70px 72px), linear-gradient(#1F2023, #1F2023);
+  --glass-bg: rgba(24, 25, 27, 0.84);
+ }
+/* self-hosted display font (latin + latin-ext for Serbian diacritics); /blend-protein/ is filled in by vite.config.ts */
+@font-face {
+  font-family: 'Audiowide';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/blend-protein/fonts/audiowide-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Audiowide';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/blend-protein/fonts/audiowide-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+    <link rel="preload" as="image" href="/blend-protein/pizzas/night-oat.webp" />
+    <link rel="preload" as="image" href="/blend-protein/logo.webp" />
+    <script type="module" crossorigin src="/blend-protein/assets/main-BIbVX_6F.js"></script>
+    <link rel="stylesheet" crossorigin href="/blend-protein/assets/main-sSsfWMH3.css">
+  <link rel="manifest" href="/blend-protein/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/blend-protein/registerSW.js"></script></head>
+  <body>
+    <div id="root"><div class="splash"><span class="splash-name">Blend</span><span class="splash-sub">Učitavanje</span></div></div>
+  </body>
+</html>
